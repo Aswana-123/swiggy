@@ -1,0 +1,51 @@
+.food-section {
+  padding: 30px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.food-section h2 {
+  margin-bottom: 20px;
+}
+
+/* SCROLL CONTAINER */
+.food-scroll {
+  display: grid;
+  grid-auto-flow: column;            /* LEFT → RIGHT */
+  grid-template-rows: repeat(2, auto); /* ONLY 2 ROWS */
+  grid-auto-columns: 120px;          /* FIX COLUMN WIDTH */
+  gap: 30px;
+ width: 100%;
+ max-width: 900px;
+  overflow-x: auto;                  /* ENABLE SCROLL */
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+}
+
+/* hide scrollbar (optional) */
+.food-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.food-scroll::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+/* ITEM */
+.food-item {
+  text-align: center;
+}
+
+.food-item img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.food-item p {
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
